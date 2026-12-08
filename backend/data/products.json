@@ -1,0 +1,704 @@
+[{
+    "name": "OPPO F21s Pro 5G",
+    "price": 245.67,
+    "description": "OPPO F21s Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/1.jpg"
+      },
+      {
+        "image": "/images/products/2.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 5
+  },
+  {
+    "name": "WRISTIO HD, Bluetooth Calling Smart Watch",
+    "price": 150.32,
+    "description": "Minix watches are exclusively designed to fulfill the advanced tech needs of today’s generation.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/2.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 9
+  },
+  {
+    "name": "Dell Inspiron 3511 Laptop",
+    "price": 440.57,
+    "description": "Dell Inspiron 3511 11th Generation Intel Core i5-1135G7 Processor (8MB Cache, up to 4.2 GHz);Operating System: Windows 10 Home Single Language, English",
+    "ratings": 2,
+    "images": [
+      {
+        "image": "/images/products/3.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Ebay",
+    "stock": 9
+  },
+  {
+    "name": "Lenovo IdeaPad Slim 3 Laptop",
+    "price": 250.45,
+    "description": "Lenovo IdeaPad Slim 311th Gen Intel Core i5-1135G7 | Speed: 2.4 GHz (Base) - 4.2 GHz (Max) | 4 Cores | 8 Threads | 8 MB Cache",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/6.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Ebay",
+    "stock": 9
+  },
+  {
+    "name": "ASUS VivoBook 15 Laptop",
+    "price": 767.32,
+    "description": "ASUS VivoBook 15 15.6-inch (39.62 cm) HD, Dual Core Intel Celeron N4020, Thin and Light Laptop (4GB RAM/256GB SSD/Integrated Graphics/Windows 11 Home/Transparent Silver/1.8 Kg), X515MA-BR011W",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/7.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Ebay",
+    "stock": 9
+  },
+  {
+    "name": "PTron Newly Launched Tangent Sports, 60Hrs Playtime",
+    "price": 15.46,
+    "description": "Gigantic 60 + Hours of music playtime on a single charge; BT5.2 Wireless headphones with ENC (Environmental Noise Cancellation) Technology to enhance your voice quality over the voice calls",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/4.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 4
+  },
+  {
+    "name": "Campus Men's Maxico Running Shoes",
+    "price": 10.12,
+    "description": "The high raised back cover with extra padding.",
+    "ratings": 3,
+    "images": [
+      {
+        "image": "/images/products/5.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Ebay",
+    "stock": 6
+  },
+  {
+    "name": "Apple iPhone 13 Pro",
+    "price": 49990,
+    "description": "A 6.1-inch iPhone with three rear cameras for switching between wide, ultra-wide and telephoto views.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-iphone-13-pro.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 12
+  },
+  {
+    "name": "Apple AirPods Max · Silver",
+    "price": 44900,
+    "description": "Over-ear headphones with cushioned ear cups, active noise cancellation and a Digital Crown for volume control.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-airpods-max-silver.webp"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "JVLcart",
+    "stock": 9
+  },
+  {
+    "name": "ASUS ZenBook Pro Duo",
+    "price": 119990,
+    "description": "A second display above the keyboard gives timelines, chat windows and tool palettes their own space.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/asus-zenbook-pro-duo.webp"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "JVLcart",
+    "stock": 6
+  },
+  {
+    "name": "Apple iPad mini (2021) · Starlight",
+    "price": 39900,
+    "description": "An 8.3-inch tablet for reading, sketching and taking notes on the go. Compatible with the second-generation Apple Pencil.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-ipad-mini-2021-starlight.webp"
+      }
+    ],
+    "category": "Tablets",
+    "seller": "JVLcart",
+    "stock": 14
+  },
+  {
+    "name": "WD Elements 2 TB Portable Drive",
+    "price": 6499,
+    "description": "An external USB hard drive with 2 TB of space for backups, photos and other large files.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/wd-elements-2-tb-portable-drive.webp"
+      }
+    ],
+    "category": "Storage",
+    "seller": "JVLcart",
+    "stock": 18
+  },
+  {
+    "name": "Amazon Echo Plus",
+    "price": 9999,
+    "description": "A home speaker with Alexa voice controls for music, timers and compatible smart-home devices.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/amazon-echo-plus.webp"
+      }
+    ],
+    "category": "Speakers",
+    "seller": "JVLcart",
+    "stock": 8
+  },
+  {
+    "name": "Acer SB220Q 21.5-inch Monitor",
+    "price": 8499,
+    "description": "A slim Full HD IPS monitor with HDMI input for a compact workstation or a second screen.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/acer-sb220q-21-5-inch-monitor.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 10
+  },
+  {
+    "name": "Apple Watch Series 4 · Gold",
+    "price": 15900,
+    "description": "A smartwatch for activity tracking, call alerts and notifications when paired with a compatible iPhone.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-watch-series-4-gold.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 7
+  },
+  {
+    "name": "Samsung Galaxy S10",
+    "price": 18999,
+    "description": "A Galaxy handset with an AMOLED display and a rear camera system with wide, ultra-wide and telephoto views.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-galaxy-s10.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 15
+  },
+  {
+    "name": "Apple MacBook Pro 14-inch · Space Grey",
+    "price": 149900,
+    "description": "A 14-inch notebook with a Liquid Retina XDR display and MagSafe charging for a portable editing setup.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-macbook-pro-14-inch-space-grey.webp"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "JVLcart",
+    "stock": 12
+  },
+  {
+    "name": "Apple AirPods",
+    "price": 11900,
+    "description": "Wireless earbuds with an Apple charging case for listening to music and taking calls on the move.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-airpods.webp"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "JVLcart",
+    "stock": 9
+  },
+  {
+    "name": "Samsung Galaxy Tab S8+ · Grey",
+    "price": 54999,
+    "description": "A 12.4-inch Android tablet with an AMOLED display and S Pen support for writing or drawing.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-galaxy-tab-s8-grey.webp"
+      }
+    ],
+    "category": "Tablets",
+    "seller": "JVLcart",
+    "stock": 6
+  },
+  {
+    "name": "SanDisk SSD Plus 1 TB",
+    "price": 5499,
+    "description": "A 2.5-inch SATA solid-state drive for upgrading storage in a compatible desktop or laptop.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/sandisk-ssd-plus-1-tb.webp"
+      }
+    ],
+    "category": "Storage",
+    "seller": "JVLcart",
+    "stock": 14
+  },
+  {
+    "name": "Apple HomePod mini · Space Grey",
+    "price": 9990,
+    "description": "A compact smart speaker with Siri voice controls and AirPlay for playing music from Apple devices.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-homepod-mini-space-grey.webp"
+      }
+    ],
+    "category": "Speakers",
+    "seller": "JVLcart",
+    "stock": 18
+  },
+  {
+    "name": "Raspberry Pi 5 · 4 GB",
+    "price": 6499,
+    "description": "A single-board computer with 4 GB of RAM for a small desktop, a home server or a hardware project.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-5-4-gb.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 8
+  },
+  {
+    "name": "realme C35",
+    "price": 10999,
+    "description": "An Android phone with a 6.6-inch display and a side-mounted fingerprint reader.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/realme-c35.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 10
+  },
+  {
+    "name": "Dell XPS 13 9300",
+    "price": 87990,
+    "description": "A compact 13.4-inch laptop with a narrow display bezel and USB-C connectivity.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/dell-xps-13-9300.webp"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "JVLcart",
+    "stock": 7
+  },
+  {
+    "name": "Beats Flex Wireless Earphones",
+    "price": 4999,
+    "description": "Neckband-style wireless earphones with magnetic earbuds and inline controls for calls and music.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/beats-flex-wireless-earphones.webp"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "JVLcart",
+    "stock": 15
+  },
+  {
+    "name": "Apple MagSafe Battery Pack",
+    "price": 7499,
+    "description": "A magnetic external battery that attaches to the back of a compatible MagSafe iPhone for portable charging.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-magsafe-battery-pack.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 12
+  },
+  {
+    "name": "Samsung CHG90 49-inch Curved Monitor",
+    "price": 74999,
+    "description": "A 32:9 curved gaming display with a 144 Hz refresh rate and room for two application windows side by side.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-chg90-49-inch-curved-monitor.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 9
+  },
+  {
+    "name": "OPPO F19 Pro+ 5G",
+    "price": 19990,
+    "description": "A 5G phone with an AMOLED screen and fast charging for everyday use.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/oppo-f19-pro-5g.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 6
+  },
+  {
+    "name": "Lenovo Yoga 920",
+    "price": 58990,
+    "description": "A convertible laptop with a 360-degree hinge that folds into tent, stand or tablet mode.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/lenovo-yoga-920.webp"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "JVLcart",
+    "stock": 14
+  },
+  {
+    "name": "Samsung Galaxy Tab · White",
+    "price": 11999,
+    "description": "A white Galaxy tablet for reading, browsing the web and watching videos on a larger screen.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-galaxy-tab-white.webp"
+      }
+    ],
+    "category": "Tablets",
+    "seller": "JVLcart",
+    "stock": 18
+  },
+  {
+    "name": "Silicon Power A55 256 GB SSD",
+    "price": 1899,
+    "description": "A 2.5-inch SATA SSD for system files, applications and frequently used documents.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/silicon-power-a55-256-gb-ssd.webp"
+      }
+    ],
+    "category": "Storage",
+    "seller": "JVLcart",
+    "stock": 8
+  },
+  {
+    "name": "Raspberry Pi USB Keyboard and Hub",
+    "price": 1999,
+    "description": "A compact wired keyboard with a built-in USB hub for plugging in a mouse and other peripherals.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-usb-keyboard-and-hub.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 10
+  },
+  {
+    "name": "Apple iPhone X",
+    "price": 17990,
+    "description": "A 5.8-inch iPhone with Face ID and dual rear cameras for wide and telephoto photography.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-iphone-x.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 7
+  },
+  {
+    "name": "LED Ring Light with Tripod",
+    "price": 1299,
+    "description": "A ring light on an adjustable stand for illuminating video calls, portraits and tabletop recordings.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/led-ring-light-with-tripod.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 15
+  },
+  {
+    "name": "Huawei MateBook X Pro",
+    "price": 79990,
+    "description": "A slim notebook with a tall 3:2 display that gives documents and spreadsheets more vertical room.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/huawei-matebook-x-pro.webp"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "JVLcart",
+    "stock": 12
+  },
+  {
+    "name": "Raspberry Pi Zero 2 W",
+    "price": 1699,
+    "description": "A compact wireless single-board computer for embedded projects where space is limited.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-zero-2-w.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 9
+  },
+  {
+    "name": "WD Gaming Drive 4 TB for PS4",
+    "price": 8999,
+    "description": "A portable USB hard drive that adds 4 TB of external game storage to a compatible PlayStation 4.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/wd-gaming-drive-4-tb-for-ps4.webp"
+      }
+    ],
+    "category": "Storage",
+    "seller": "JVLcart",
+    "stock": 6
+  },
+  {
+    "name": "realme XT",
+    "price": 13999,
+    "description": "An Android phone with a Super AMOLED display and a quad-camera setup for everyday photography.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/realme-xt.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 14
+  },
+  {
+    "name": "Apple iPhone USB Power Adapter and Cable",
+    "price": 1699,
+    "description": "A USB wall adapter and charging cable for iPhones with a Lightning port.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/apple-iphone-usb-power-adapter-and-cable.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 18
+  },
+  {
+    "name": "Raspberry Pi Camera Module 3",
+    "price": 2799,
+    "description": "A 12-megapixel autofocus camera module for still images and video on a compatible Raspberry Pi.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-camera-module-3.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 8
+  },
+  {
+    "name": "OPPO A57",
+    "price": 11990,
+    "description": "An OPPO A-series smartphone for messaging, photography, maps and everyday apps.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/oppo-a57.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 10
+  },
+  {
+    "name": "Raspberry Pi USB Optical Mouse",
+    "price": 799,
+    "description": "A wired optical mouse with a scroll wheel and USB connection for a desktop or Raspberry Pi.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-usb-optical-mouse.webp"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "JVLcart",
+    "stock": 7
+  },
+  {
+    "name": "Samsung Galaxy S8",
+    "price": 14999,
+    "description": "A compact Galaxy phone with a curved-edge AMOLED display and a rear fingerprint reader.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-galaxy-s8.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 15
+  },
+  {
+    "name": "Raspberry Pi Pico W",
+    "price": 649,
+    "description": "A small RP2040 microcontroller board with Wi-Fi for connected sensors and electronics projects.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/raspberry-pi-pico-w.webp"
+      }
+    ],
+    "category": "Computing",
+    "seller": "JVLcart",
+    "stock": 12
+  },
+  {
+    "name": "vivo S1",
+    "price": 12990,
+    "description": "A smartphone with an AMOLED display and an in-display fingerprint reader.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/vivo-s1.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 9
+  },
+  {
+    "name": "realme X",
+    "price": 14999,
+    "description": "A pop-up selfie camera leaves the front of its AMOLED display free of a camera cutout.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/realme-x.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 6
+  },
+  {
+    "name": "OPPO K1",
+    "price": 9990,
+    "description": "A mobile phone with an AMOLED screen and an in-display fingerprint reader.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/oppo-k1.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 14
+  },
+  {
+    "name": "Samsung Galaxy S7",
+    "price": 10499,
+    "description": "A Galaxy S-series phone with a 5.1-inch display and expandable microSD storage.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/samsung-galaxy-s7.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 18
+  },
+  {
+    "name": "vivo V9",
+    "price": 10490,
+    "description": "A 6.3-inch smartphone with a front-facing selfie camera and a rear fingerprint reader.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/vivo-v9.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 8
+  },
+  {
+    "name": "vivo X21",
+    "price": 14990,
+    "description": "A vivo X-series handset with an AMOLED screen and dual rear cameras for portrait photography.",
+    "ratings": 0,
+    "images": [
+      {
+        "image": "/art/catalog/vivo-x21.webp"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "JVLcart",
+    "stock": 10
+  }
+]
