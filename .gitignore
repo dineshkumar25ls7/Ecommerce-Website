@@ -1,0 +1,12 @@
+node_modules/
+dist/
+frontend/build/
+.local/
+.sites-runtime/
+.env
+backend/config/config.env
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env.*
+!.env.example
